@@ -70,3 +70,5 @@ Recorrer con WHILE
 ### Ejemplo Arrays
 
 <img width="1456" height="553" alt="image" src="https://github.com/user-attachments/assets/b8eb3536-2a34-416e-b84e-0e06850a8cd8" />
+
+<img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/e6671f72-035d-4823-a894-cb9ec10a5ffb" />
