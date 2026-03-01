@@ -67,5 +67,6 @@ Recorrer con WHILE
 <img width="457" height="182" alt="image" src="https://github.com/user-attachments/assets/424e9323-cb72-475a-a7eb-a3ff4e1a78d0" />
 
 ***
+### Ejemplo Arrays
 
 <img width="1456" height="553" alt="image" src="https://github.com/user-attachments/assets/b8eb3536-2a34-416e-b84e-0e06850a8cd8" />
