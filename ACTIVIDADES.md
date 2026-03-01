@@ -2,7 +2,7 @@
 
 Las actividades seran entregadas en git con el siguiente formato
 
-Tipo de Actividad
+Tipo de Actividad Semanal Diaria
 * Creacion de sistemas - REQ. # DE SEMANA- GRADO Y SECCION EJ. **REQ.SEM5-2B.JAVA** 
 * Deteccion de codigos - DET. # DE SEMANA- GRADO Y SECCION EJ. **DET.SEM5-2B.JAVA** EN CASO DE SOLICITAR TXT SERIA **DET.SEM5-2B.TXT**
 
