@@ -1,1 +1,3 @@
-### Universidad Tecnologica de Torreon
+Ing Ricardo Rivera Machado - Programacion Estructurada 
+Horario de Atencion 7:00 am - 2:00 pm 
+Fin de semana depende mi estado de animo o actividad que este haciendo
