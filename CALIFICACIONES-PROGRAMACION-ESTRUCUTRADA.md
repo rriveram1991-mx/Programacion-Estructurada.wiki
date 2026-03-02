@@ -1,18 +1,18 @@
 ### 2B TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/efea8421-645a-45fb-bf77-85165c73cc13" />
+<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/5c0d5576-3650-40c4-a32e-8f57cdfe3315" />
 
 ### 2C TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/85fd4210-a849-4b4d-a3be-2d0c5b1e42ee" />
+<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/63a83224-a34d-4265-bfdf-2a2547ef3edc" />
 
 ### 2D TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/cd56b2bb-f775-4a33-bf34-ed8babb8e3f7" />
+<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/fba2505e-10f1-4038-840f-33d808811af6" />
 
 ### 2E TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/20bb095f-97ab-47bf-993e-7a1205d4bf68" />
+<img width="1010" height="573" alt="image" src="https://github.com/user-attachments/assets/02c97625-54d6-49b6-8760-2802e465502d" />
 
 
 <img width="221" height="179" alt="pngfind com-pregunta-png-4754925" src="https://github.com/user-attachments/assets/b2ee11e4-9aa4-4cc9-8320-5d0bddb482a2" />  ****PUEDES PREGUNTAR SIN PROBLEMA****
