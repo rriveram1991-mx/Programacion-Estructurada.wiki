@@ -8,8 +8,8 @@ Tipo de Actividad Semanal Diaria
 
 En caso de aplicar examen para salvacion
 
-* Creacion de sistemas - REQ. # DE SEMANA- GRADO Y SECCION EJ. **REQEX.SEM5-2B.JAVA** 
-* Deteccion de errores y solucion - DET. # DE SEMANA- GRADO Y SECCION EJ. **DETEX.SEM5-2B.JAVA** EN CASO DE SOLICITAR TXT SERIA **DETEX.SEM5-2B.TXT**
+* Creacion de sistemas - EXSREQ. # DE SEMANA- GRADO Y SECCION EJ. **EXSREQ.SEM5-2B.JAVA** 
+* Deteccion de errores y solucion - EXSDET. # DE SEMANA- GRADO Y SECCION EJ. **EXSDET.SEM5-2B.JAVA** EN CASO DE SOLICITAR TXT SERIA **EXSDET.SEM5-2B.TXT**
 
 Las actividades seran entregadas en ese formato y subidas en su carpeta correspondiente dependiendo la semana en que nos encontremos
 
