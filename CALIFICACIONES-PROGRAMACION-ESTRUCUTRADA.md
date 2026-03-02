@@ -1,6 +1,6 @@
-### 2B TSU UNIDAD 1 Y 2 
+### 2B TSU UNIDAD 1 Y 2 - ACTUALIZADO -
 
-<img width="1010" height="973" alt="image" src="https://github.com/user-attachments/assets/5c0d5576-3650-40c4-a32e-8f57cdfe3315" />
+<img width="1010" height="973" alt="image" src="https://github.com/user-attachments/assets/b0c4f9d5-aa02-4056-82ff-7dbf956d0278" />
 
 ### 2C TSU UNIDAD 1 Y 2 
 
