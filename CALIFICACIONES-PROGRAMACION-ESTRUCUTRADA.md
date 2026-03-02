@@ -8,7 +8,7 @@
 
 ### 2D TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="773" alt="image" src="https://github.com/user-attachments/assets/fba2505e-10f1-4038-840f-33d808811af6" />
+<img width="1010" height="773" alt="image" src="https://github.com/user-attachments/assets/26112c55-ff7a-42d5-ae89-ddc1ca037aa0" />
 
 ### 2E TSU UNIDAD 1 Y 2 
 
