@@ -14,7 +14,7 @@
 
 ### 2E TSU UNIDAD 1 Y 2 
 
-<img width="1010" height="973" alt="image" src="https://github.com/user-attachments/assets/90ba84b1-6169-450e-ad4e-73619db4d372" />
+<img width="1010" height="973" alt="image" src="https://github.com/user-attachments/assets/0f362ff7-a164-481c-8fa2-1097f3d2eb4c" />
 
 
 <img width="221" height="179" alt="pngfind com-pregunta-png-4754925" src="https://github.com/user-attachments/assets/b2ee11e4-9aa4-4cc9-8320-5d0bddb482a2" />  ****PUEDES PREGUNTAR SIN PROBLEMA****
