@@ -703,12 +703,12 @@ Resumen corto:
 
 Un array bidimensional sirve para representar información en forma de tabla (filas y columnas) como:
 
-*** calificaciones**
+* calificaciones - un sistema escolar
 
-*** mapas de juegos**
+* mapas de juegos - Un mapa de un juego tipo ajedrez o tic-tac-toe.
 
-*** imágenes**
+* imágenes - pixeles
 
-*** tablas de datos**
+* tablas de datos
 
-*** matrices matemáticas**
+* matrices matemáticas - ingeniería, física o estadísticas
