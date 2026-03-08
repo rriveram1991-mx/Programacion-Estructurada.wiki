@@ -1,0 +1,1 @@
+Un array bidimensional es como una tabla con filas y columnas (una matriz). Aquí tienes un ejemplo sencillo.
